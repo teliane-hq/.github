@@ -43,6 +43,6 @@ Votre assistant vocal décroche à votre place, répond et note le message.
 
 <div align="center">
 
-**[teliane.com](https://teliane.com)** · [Tarifs](https://teliane.com/tarifs) · [Contact](https://teliane.com/contact) · [YouTube](https://www.youtube.com/@Teliane_com) · [Instagram](https://www.instagram.com/teliane_com/)
+**[teliane.com](https://teliane.com)** · [Tarifs](https://teliane.com/tarifs) · [Contact](https://teliane.com/contact) · [YouTube](https://www.youtube.com/@Teliane_com) · [Instagram](https://www.instagram.com/teliane_com/) · [Pinterest](https://www.pinterest.com/teliane_com/)
 
 </div>
